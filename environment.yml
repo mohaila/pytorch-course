@@ -1,0 +1,24 @@
+name: pytorch
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pip
+  - pytorch-gpu
+  - torchvision
+  - torchaudio
+  - scikit-learn
+  - scikit-image
+  - pandas
+  - matplotlib
+  - seaborn
+  - ipykernel
+  - ipywidgets
+  - jupyterlab
+  - notebook
+  - qtconsole
+  - pyqt
+  - graphviz
+  - pip:
+    - torchviz
+    - deeplay
